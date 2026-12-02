@@ -1,0 +1,11 @@
+{
+  "path": "equatorial-guinea/national/caselaw",
+  "name": "Case law: Equatorial Guinea: case law (private)",
+  "language": "en",
+  "kind": "judgments",
+  "history": "in-force",
+  "in_force_trailer": "Decided",
+  "corpus": "gq/national/caselaw",
+  "coverage": "7 decisions, one file and one commit each, dated the day decided",
+  "record_note": "Court decisions, not laws. Published by Lexifina for free, non-commercial public access, with the source named. The terms the decisions are reused under are in LICENSE."
+}
